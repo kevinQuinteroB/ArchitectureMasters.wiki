@@ -9,7 +9,7 @@
 
 ## Kevin Steven Quintero Buitrago
 
-![](blob:https://web.whatsapp.com/cd01672b-9865-449d-81e6-ee37706cd46a)
+[![Whats-App-Image-2024-02-12-at-9-46-04-PM-1.jpg](https://i.postimg.cc/xdC7z8wr/Whats-App-Image-2024-02-12-at-9-46-04-PM-1.jpg)](https://postimg.cc/68kYsW6z)
 
 Soy estudiante de ingeniería de sistemas nacido en la cuidad de Bucaramanga, actualmente tengo una edad de 20 años y me encuentro cursando el sexto semestre de dicha carrera y ademas soy egresado del colegio San Jose de la Salle. Me encanta leer, ver series, meterme en el mundo de la tecnología y jugar o ver deportes como el fútbol y el baloncesto.
 
