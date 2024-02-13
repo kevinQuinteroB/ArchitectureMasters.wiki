@@ -1,2 +1,0 @@
-Bienvenidos al repositorio de GitHub dedicado al curso de Arquitectura de Computadores. Este espacio ha sido creado con el propósito de servir como una plataforma centralizada para el intercambio, colaboración y seguimiento de las diferentes actividades y proyectos asociados con el curso. Aquí, los estudiantes pertenecientes al grupo ArchitectureMasters podrán subir todos los recursos necesarios que fueron usados en cada una de las actividades del curso.
-
