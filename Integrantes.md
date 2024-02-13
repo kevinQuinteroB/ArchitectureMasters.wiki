@@ -10,6 +10,6 @@
 ## Kevin Steven Quintero Buitrago
 
 
-Soy estudiante de ingeniería de sistemas, ya voy por el sexto semestre y salí del colegio San Jose de la Salle. Me encanta leer, ver series, meterme en el mundo de la tecnología y jugar o ver deportes como el fútbol y el baloncesto.
+Soy estudiante de ingeniería de sistemas nacido en la cuidad de Bucaramanga, actualmente tengo una edad de 20 años y me encuentro cursando el sexto semestre de dicha carrera y ademas soy egresado del colegio San Jose de la Salle. Me encanta leer, ver series, meterme en el mundo de la tecnología y jugar o ver deportes como el fútbol y el baloncesto.
 
 El deporte es mi escape y mi manera de mantenerme en forma, tanto mental como físicamente. El fútbol y el baloncesto no solo me divierten, sino que también me enseñan sobre el trabajo en equipo y la persistencia.
