@@ -2,7 +2,7 @@
 
 Estudiante de ingeniería de sistemas UIS, 20 años, cursando séptimo semestre, egresado de Institución Educativa Liceo Patria, apasionado por el Motorsports, los videojuegos y la tecnología.
 
-Las carreras de autos me han enseñado algo importante: Nunca rendirse sin importar la cantidad de obstaculos o cambio en los planes que puedan ocurrir
+Las carreras de autos me han enseñado algo importante: Nunca rendirse sin importar la cantidad de obstáculos o cambio de planes que puedan ocurrir.
 
 ## Mateo Geronimo Ortiz Cruzate
 
