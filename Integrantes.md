@@ -4,6 +4,8 @@ Estudiante de ingeniería de sistemas UIS, 20 años, cursando séptimo semestre,
 
 Las carreras de autos me han enseñado algo importante: Nunca rendirse sin importar la cantidad de obstáculos o cambio de planes que puedan ocurrir.
 
+Email: juanmanuelortizpabon@gmail.com
+
 ## Mateo Geronimo Ortiz Cruzate
 
 
