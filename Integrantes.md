@@ -16,6 +16,8 @@ Email: tizmate@gmail.com
 
 ## Nataly Cristina Ortiz Salinas
 
+![](<a href='https://postimages.org/' target='_blank'><img src='https://i.postimg.cc/rsqVWr6n/DSC-2302-copia-1.jpg' border='0' alt='DSC-2302-copia-1'/></a>)
+
 Estudiante del pregrado ingeniería de sistemas de la universidad industrial de Santander, cursando sexto semestre, realizando los primeros cuatro semestres en la sede de Málaga, hizo sus estudios en la Escuela Normal Superior Francisco de Paula Santander en Málaga.
 Me gusta las actividades al aire libre, los animales, leer y la tecnología
 “Mi carrera nos permite convertir problemáticas e ideas en soluciones tangibles a través del desarrollo”
