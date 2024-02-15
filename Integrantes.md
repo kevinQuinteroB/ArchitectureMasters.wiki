@@ -8,6 +8,8 @@ Email: juanmanuelortizpabon@gmail.com
 
 ## Mateo Geronimo Ortiz Cruzate
 
+[![mateo-ft.jpg](https://i.postimg.cc/tgpdwdK5/mateo-ft.jpg)](https://postimg.cc/WdYJJZbF)
+
 Estudiante de ingeniería de sistemas, 21 años, cursando octavo semestre, egresado del Instituto Técnico Aquileo Parra en Barichara. Apasionado por la inteligencia artificial y el Deep Learning. Entre mis aficiones están la lectura, los videojuegos y el deporte.
 
 Email: tizmate@gmail.com
